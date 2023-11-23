@@ -7,7 +7,7 @@ Hey daar! 👋 Ik ga je meenemen door de levenscyclus van het ontwikkelen van on
 Voordat ik de code indook, heb ik eerst de Living Styleguide geanalyseerd. Elementen zoals kleuren, lettertypen en lay-out die zouden profiteren van custom properties werden geïdentificeerd. In dit project richt ik me op primaire, secundaire en accentkleuren.
 
 ## 2. **Opzetten van Custom Properties:**
-In de `:root` selector van mijn CSS-bestand heb ik de custom properties gedefinieerd. Ik heb gekozen voor `--primary-color`, `--secondary-color`, en `--accent-color` om ons kleurenschema te vertegenwoordigen. Hierdoor kunnen we gemakkelijk een consistente uitstraling behouden.
+In de `:root` selector van mijn CSS-bestand heb ik de custom properties gedefinieerd. Ik heb gekozen voor `--primary-color`, `--secondary-color`, en `--accent-color` om mijn kleurenschema te vertegenwoordigen. Hierdoor kan ik gemakkelijk een consistente uitstraling behouden.
 
 ```css
 :root {
@@ -60,5 +60,5 @@ Ik besloot een complementair kleurenpalet toe te voegen om de visuele aantrekkin
 ## 6. **Review en Documentatie:**
 Na het voltooien van de implementatie heb ik de site beoordeeld om ervoor te zorgen dat alles eruitziet en zich gedraagt zoals verwacht. Daarnaast heb ik de custom properties en hun gebruik gedocumenteerd in de projectwiki.
 
-Dat is alles! We hebben nu een strakke website met een consistent kleurenschema dankzij custom properties. Voel je vrij om de kleuren aan te passen of voort te bouwen op deze basis indien nodig! 😊✨
+Dat is alles! ik heb nu een strakke website met een consistent kleurenschema dankzij custom properties! 😊✨
 ```
