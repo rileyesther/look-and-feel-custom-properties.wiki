@@ -19,7 +19,8 @@ In de `:root` selector van mijn CSS-bestand heb ik de custom properties gedefini
 ```
 
 ## 3. **Structureren van de HTML:**
-Ik heb de HTML gestructureerd met een header met navigatie, een hoofdinhoudsgebied, een zijbalk en een voettekst. De navigatie heeft nu een overzichtelijke lijst met links.
+Ik heb de HTML gestructureerd met een header met navigatie, een hoofd inhouds gebied, een zijbalk en een voettekst. De navigatie heeft nu een overzichtelijke lijst met links. Ook heb ik spaties tussen het stukje code van de header en main bijvoorbeeld zodat het wat makkelijker leest.
+Ik heb mijn code in een semantische vorm geschreven zodat dat ook wat meer overzicht geeft.
 
 ```html
 <header>
